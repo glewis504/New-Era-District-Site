@@ -1,0 +1,29 @@
+{
+  "officers": [
+    { "role": "Moderator", "name": "Rev. Gregory P. Nichols", "church": "Mt. Horeb Baptist Ministries" },
+    { "role": "1st Vice Moderator", "name": "Rev. Alfred White", "church": "Mt. Sinai Baptist Church" },
+    { "role": "2nd Vice Moderator", "name": "Rev. Jon Gray", "church": "Second Baptist Church, Independence" },
+    { "role": "3rd Vice Moderator", "name": "Rev. John Lewis", "church": "2nd Missionary Baptist Church" },
+    { "role": "Finance Chairman", "name": "Rev. Tony Gray", "church": "Pleasant Green Baptist Church" },
+    { "role": "Executive Secretary", "name": "Sis. Patricia Jones", "church": "United Baptist Church" },
+    { "role": "Recording Secretary", "name": "Sis. Erna Boggess", "church": "Progressive Baptist Church" },
+    { "role": "Corresponding Secretary", "name": "Mrs. LaTanya Patton", "church": "Haven of Rest Baptist Church" },
+    { "role": "Treasurer", "name": "Mrs. Belinda Hammons", "church": "Ebenezer Baptist Church" },
+    { "role": "Auditor", "name": "Rev. Stewart Johnson", "church": "St. Mark Baptist Church" },
+    { "role": "Parliamentarian", "name": "Deacon Curtis Hammons", "church": "Ebenezer Baptist Church" },
+    { "role": "Camp Director", "name": "Rev. John Gray", "church": "Second Baptist Church, Independence" },
+    { "role": "Director of Publications", "name": "Sis. Brenda Rucker", "church": "St. Mark Baptist Church" },
+    { "role": "Music Director", "name": "Sister Hattie Lewis", "church": "Progressive Baptist Church" },
+    { "role": "Statistician", "name": "Rev. James Jones", "church": "United Baptist Church" }
+  ],
+  "board": [
+    { "role": "Board Member", "name": "Rev. B. G. Roberson", "church": "Corinthian Baptist Church" },
+    { "role": "Board Member", "name": "Rev. Dr. John Modest Miles", "church": "Morning Star Baptist Church" }
+  ],
+  "trustees": [
+    { "role": "Trustee", "name": "Rev. Gregory Nichols", "church": "Mt. Horeb Baptist Ministries" },
+    { "role": "Trustee", "name": "Rev. Linson Nelson", "church": "Cornerstone Baptist Church" },
+    { "role": "Trustee", "name": "Deacon Eddie Davis", "church": "Friendship Baptist Church" },
+    { "role": "District Van Coordinator", "name": "Sister Mary Burnett", "church": "St. Paul Baptist Church" }
+  ]
+}

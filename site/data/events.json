@@ -1,0 +1,25 @@
+{
+  "events": [
+    {
+      "month": "AUG",
+      "day": "8",
+      "title": "District Van Fundraiser",
+      "description": "Support the New Era District van ministry — details and flyer available from the Director of Publications.",
+      "sort_date": "2026-08-08"
+    },
+    {
+      "month": "SEP",
+      "day": "26",
+      "title": "Young Adult Regional Gathering",
+      "description": "YYA Ministry hosts a district-wide young adult event — see the Youth & Young Adult page.",
+      "sort_date": "2026-09-26"
+    },
+    {
+      "month": "APR",
+      "day": "23–24",
+      "title": "Louis B. Parker Workshop",
+      "description": "April 23–24, 2027 — hosted by the Laymen Ministry. More on the Scholarships page.",
+      "sort_date": "2027-04-23"
+    }
+  ]
+}

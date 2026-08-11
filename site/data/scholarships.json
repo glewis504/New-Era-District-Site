@@ -1,0 +1,28 @@
+{
+  "scholarships": [
+    {
+      "anchor": "louis-b-parker",
+      "title": "Louis B. Parker Laymen Scholarship Fund",
+      "sponsor": "Laymen Ministry",
+      "description": "Serves as a memorial to Louis Parker for his dedicated, devoted, and faithful love of knowledge through education. Each church, officer, and auxiliary is asked to contribute $100 annually."
+    },
+    {
+      "anchor": "hattie-p-lewis",
+      "title": "Hattie P. Lewis Music Scholarship",
+      "sponsor": "Music Department",
+      "description": "Honors Sister Hattie Lewis's legacy of music ministry, supporting students pursuing music education and performance."
+    },
+    {
+      "anchor": "congress-scholarship",
+      "title": "Congress of Christian Education Youth Scholarship",
+      "sponsor": "Congress of Christian Education",
+      "description": "Supports youth pursuing continued education, awarded through the Congress of Christian Education auxiliary."
+    },
+    {
+      "anchor": "wmu-scholarship",
+      "title": "Woman's Missionary Union Book Scholarship Fund",
+      "sponsor": "WMU",
+      "description": "Helps students offset the cost of books and educational materials each academic year."
+    }
+  ]
+}

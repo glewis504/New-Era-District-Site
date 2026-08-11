@@ -1,0 +1,184 @@
+{
+  "churches": [
+    {
+      "name": "Bethany Baptist",
+      "address": "2216 East 13th Street, Kansas City, MO 64127",
+      "phone": "(816) 231-6961",
+      "pastor": "Rev. Donald Ford, II"
+    },
+    {
+      "name": "Corinthian Baptist",
+      "address": "6841 Sni-A-Bar, Kansas City, MO 64129",
+      "phone": "(816) 924-4196",
+      "pastor": "Rev. B. G. Roberson"
+    },
+    {
+      "name": "Cornerstone Missionary Baptist",
+      "address": "2911 East 37th St., Kansas City, MO 64128",
+      "phone": "(816) 921-4969",
+      "pastor": ""
+    },
+    {
+      "name": "Ebenezer M.B. Church",
+      "address": "8640 Sni-A-Bar Road, Kansas City, MO 64127",
+      "phone": "(816) 483-4606",
+      "pastor": "Rev. Kevin McNeil (Pastor Emeritus: Rev. Jesse Frazier)"
+    },
+    {
+      "name": "Fellowship Baptist",
+      "address": "7106 Prospect Avenue, Kansas City, MO",
+      "phone": "(816) 444-6866",
+      "pastor": "Rev. Marvin Tigner"
+    },
+    {
+      "name": "Friendship Baptist",
+      "address": "3530 Chelsea Dr., Kansas City, MO 64128",
+      "phone": "(816) 861-3252",
+      "pastor": "Rev. James A. Terrance, Jr."
+    },
+    {
+      "name": "Greater Bethel Baptist Church",
+      "address": "9201 Eastern Ave., Kansas City, MO 64138",
+      "phone": "(816) 761-3400",
+      "pastor": "Rev. Victor Lee"
+    },
+    {
+      "name": "Greenwood Baptist Church",
+      "address": "3501 E. Meyer Blvd, Kansas City, MO",
+      "phone": "",
+      "pastor": "Rev. Mikiata Carroll"
+    },
+    {
+      "name": "Haven of Rest Baptist Church",
+      "address": "2637 East 28th St., Kansas City, MO 64128",
+      "phone": "(816) 924-7316",
+      "pastor": "Rev. Monscenior Cunningham"
+    },
+    {
+      "name": "Holy Hill Baptist Church",
+      "address": "201 NW 11th Street, Blue Springs, MO 64015",
+      "phone": "(816) 220-3444",
+      "pastor": "Rev. Donald Graves"
+    },
+    {
+      "name": "Morning Star Baptist Church",
+      "address": "2411 East 27th Street, Kansas City, MO 64108",
+      "phone": "(816) 923-3559",
+      "pastor": "Dr. John Modest Miles"
+    },
+    {
+      "name": "Mt. Carmel Baptist Church",
+      "address": "2747 Cleveland, Kansas City, MO 64128",
+      "phone": "(816) 923-0100",
+      "pastor": "Rev. Linson Nelson"
+    },
+    {
+      "name": "Mt. Horeb Baptist Ministries",
+      "address": "5001 Agnes, Kansas City, MO 64130",
+      "phone": "(816) 924-2208",
+      "pastor": "Rev. Gregory Nichols"
+    },
+    {
+      "name": "Mt. Sinai Missionary Baptist Church",
+      "address": "3634 Brooklyn Avenue, Kansas City, MO 64109",
+      "phone": "(816) 923-5815",
+      "pastor": "Dr. Alfred White"
+    },
+    {
+      "name": "New Hope Missionary Baptist Church",
+      "address": "4733 Elmwood Avenue, Kansas City, MO 64130",
+      "phone": "(816) 252-9915",
+      "pastor": "Rev. Eddie Reed"
+    },
+    {
+      "name": "Paradise Baptist Church",
+      "address": "1600 East 58th St., Kansas City, MO 64110",
+      "phone": "(816) 363-4188",
+      "pastor": "Rev. Michael Phillips"
+    },
+    {
+      "name": "Pleasant Green Baptist Church",
+      "address": "2910 East 30th, Kansas City, MO 64128",
+      "phone": "(816) 923-7814",
+      "pastor": "Rev. Tony Gray"
+    },
+    {
+      "name": "Progressive Baptist Church",
+      "address": "2945 Bales, Kansas City, MO 64128",
+      "phone": "(816) 921-5095",
+      "pastor": "Rev. Jeremy Robertson"
+    },
+    {
+      "name": "Rock of Ages Baptist",
+      "address": "3806 Prospect Avenue, Kansas City, MO 64128",
+      "phone": "(816) 921-8777",
+      "pastor": "Rev. Robin M. Morgan"
+    },
+    {
+      "name": "St. James Baptist",
+      "address": "508 West 43rd, Kansas City, MO 64111",
+      "phone": "(816) 931-4958",
+      "pastor": ""
+    },
+    {
+      "name": "St. Mark Missionary Baptist Church",
+      "address": "4300 E. 31st Street, Kansas City, MO 64128",
+      "phone": "(816) 861-8477",
+      "pastor": "Rev. Robert Tinch (Pastor Emeritus: Rev. Stewart Johnson)"
+    },
+    {
+      "name": "St. Paul Missionary Baptist Church",
+      "address": "3238 Paseo Blvd., Kansas City, MO 64109",
+      "phone": "(913) 602-0718",
+      "pastor": "Rev. C. J. Gooden"
+    },
+    {
+      "name": "Second Baptist Church, Independence",
+      "address": "116 East White Oak, Independence, MO 64050",
+      "phone": "(816) 461-6020",
+      "pastor": "Rev. Jon Gray"
+    },
+    {
+      "name": "Second Baptist Church, Kansas City",
+      "address": "3620 E. 39th St., Kansas City, MO 64130",
+      "phone": "(816) 921-2326",
+      "pastor": "Rev. Joe Callahan"
+    },
+    {
+      "name": "Second Missionary Baptist Church of Grandview",
+      "address": "5111 Harry S. Truman Dr., Grandview, MO 64030",
+      "phone": "(816) 763-3999",
+      "pastor": ""
+    },
+    {
+      "name": "Skylight Baptist Church",
+      "address": "7101 Chestnut, Kansas City, MO 64132",
+      "phone": "(816) 361-2235",
+      "pastor": "Rev. Troy Walker"
+    },
+    {
+      "name": "Southside First Baptist",
+      "address": "2015 East 50th St., Kansas City, MO 64130",
+      "phone": "(816) 924-2489",
+      "pastor": "Rev. Raphael Williams"
+    },
+    {
+      "name": "The Mount Christian Worship Center",
+      "address": "409 W. 119th Terrace, Kansas City, MO 64145",
+      "phone": "",
+      "pastor": "Rev. Willie Thornton"
+    },
+    {
+      "name": "United Baptist Church",
+      "address": "2745 Campbell, Kansas City, MO 64109",
+      "phone": "",
+      "pastor": ""
+    },
+    {
+      "name": "Westminster Baptist Church",
+      "address": "11260 Bristol Terr, Kansas City, MO",
+      "phone": "(816) 921-4205",
+      "pastor": "Rev. Engus Carter"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# After deploying to Netlify, enable Identity + Git Gateway in the Netlify
+# dashboard, then invite your volunteer's email address. They'll set a
+# password and log in at yoursite.org/admin — no GitHub account needed.
+
+media_folder: "assets/img/uploads"
+public_folder: "/assets/img/uploads"
+
+site_url: https://neweramissionarybda.org
+display_url: https://neweramissionarybda.org
+
+collections:
+  - name: "events"
+    label: "Announcements & Events"
+    label_singular: "Event"
+    files:
+      - name: "events"
+        label: "Events List"
+        file: "data/events.json"
+        fields:
+          - { label: "Events", name: "events", widget: "list", label_singular: "Event", summary: "{{title}} — {{month}} {{day}}",
+              fields:
+                - { label: "Month (3 letters, e.g. AUG)", name: "month", widget: "string" }
+                - { label: "Day (e.g. 8, or 23–24)", name: "day", widget: "string" }
+                - { label: "Title", name: "title", widget: "string" }
+                - { label: "Description", name: "description", widget: "text" }
+                - { label: "Date (for sorting — use the first day of the event)", name: "sort_date", widget: "date", format: "YYYY-MM-DD" }
+            }
+
+  - name: "officers"
+    label: "Officers, Board & Trustees"
+    files:
+      - name: "officers"
+        label: "Officers / Board / Trustees"
+        file: "data/officers.json"
+        fields:
+          - { label: "Officers", name: "officers", widget: "list", label_singular: "Officer", summary: "{{role}} — {{name}}",
+              fields:
+                - { label: "Role / Title", name: "role", widget: "string" }
+                - { label: "Name", name: "name", widget: "string" }
+                - { label: "Church", name: "church", widget: "string" }
+            }
+          - { label: "Board Members", name: "board", widget: "list", label_singular: "Board Member", summary: "{{name}}",
+              fields:
+                - { label: "Role / Title", name: "role", widget: "string", default: "Board Member" }
+                - { label: "Name", name: "name", widget: "string" }
+                - { label: "Church", name: "church", widget: "string" }
+            }
+          - { label: "Trustees", name: "trustees", widget: "list", label_singular: "Trustee", summary: "{{name}}",
+              fields:
+                - { label: "Role / Title", name: "role", widget: "string", default: "Trustee" }
+                - { label: "Name", name: "name", widget: "string" }
+                - { label: "Church", name: "church", widget: "string" }
+            }
+
+  - name: "churches"
+    label: "Member Churches"
+    files:
+      - name: "churches"
+        label: "Church Directory"
+        file: "data/churches.json"
+        fields:
+          - { label: "Churches", name: "churches", widget: "list", label_singular: "Church", summary: "{{name}}",
+              fields:
+                - { label: "Church Name", name: "name", widget: "string" }
+                - { label: "Address", name: "address", widget: "string" }
+                - { label: "Phone", name: "phone", widget: "string", required: false }
+                - { label: "Pastor", name: "pastor", widget: "string", required: false }
+            }
+
+  - name: "scholarships"
+    label: "Scholarships"
+    files:
+      - name: "scholarships"
+        label: "Scholarship Funds"
+        file: "data/scholarships.json"
+        fields:
+          - { label: "Scholarships", name: "scholarships", widget: "list", label_singular: "Scholarship", summary: "{{title}}",
+              fields:
+                - { label: "Page Anchor (no spaces, e.g. louis-b-parker)", name: "anchor", widget: "string" }
+                - { label: "Title", name: "title", widget: "string" }
+                - { label: "Sponsoring Ministry", name: "sponsor", widget: "string" }
+                - { label: "Description", name: "description", widget: "text" }
+            }
+
+  - name: "blog"
+    label: "Blog Posts"
+    files:
+      - name: "blog"
+        label: "Blog / Devotionals"
+        file: "data/blog.json"
+        fields:
+          - { label: "Posts", name: "posts", widget: "list", label_singular: "Post", summary: "{{title}} — {{author}}",
+              fields:
+                - { label: "Title", name: "title", widget: "string" }
+                - { label: "Author", name: "author", widget: "string" }
+                - { label: "Date", name: "date", widget: "date", format: "YYYY-MM-DD" }
+                - { label: "Excerpt / Full Text", name: "excerpt", widget: "text" }
+            }
+
+  - name: "settings"
+    label: "Site Settings"
+    files:
+      - name: "settings"
+        label: "Contact Info & Homepage Text"
+        file: "data/site-settings.json"
+        fields:
+          - { label: "Organization Full Name", name: "org_name", widget: "string" }
+          - { label: "Short Name (header)", name: "org_short_name", widget: "string" }
+          - { label: "Tagline", name: "tagline", widget: "string" }
+          - { label: "Address Line 1", name: "address_line1", widget: "string" }
+          - { label: "Address Line 2", name: "address_line2", widget: "string" }
+          - { label: "Phone (display, e.g. (816) 456-7531)", name: "phone", widget: "string" }
+          - { label: "Phone Link (e.g. tel:8164567531)", name: "phone_href", widget: "string" }
+          - { label: "Email", name: "email", widget: "string" }
+          - { label: "Email Link (e.g. mailto:you@example.com)", name: "email_href", widget: "string" }
+          - { label: "Facebook URL", name: "facebook_url", widget: "string" }
+          - { label: "Webmaster Name", name: "webmaster", widget: "string" }
+          - { label: "Publications Director Name", name: "publications_director", widget: "string" }
+          - { label: "Moderator Name", name: "moderator_name", widget: "string" }
+          - { label: "Moderator's Church", name: "moderator_church", widget: "string" }
+          - { label: "Moderator Quote (homepage)", name: "moderator_quote", widget: "text" }
+          - { label: "Hero Bible Verse (homepage)", name: "hero_verse", widget: "string" }
+          - { label: "Member Church Count (e.g. 30+)", name: "member_church_count", widget: "string" }
+          - { label: "Founding Era (e.g. 1907)", name: "founding_era", widget: "string" }
+          - { label: "Ministry Count (e.g. 11)", name: "ministry_count", widget: "string" }
